@@ -1,0 +1,114 @@
+# =========================
+
+# Java / Maven
+
+# =========================
+
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+
+*.log
+
+# =========================
+
+# Build / Temporary files
+
+# =========================
+
+build/
+dist/
+out/
+tmp/
+temp/
+
+# =========================
+
+# IDE files
+
+# =========================
+
+# IntelliJ IDEA
+
+.idea/
+*.iml
+
+# Eclipse
+
+.project
+.classpath
+.settings/
+
+# VS Code
+
+.vscode/
+
+# NetBeans
+
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# =========================
+
+# OS generated files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Database files
+
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+
+# Compiled source folders
+
+# =========================
+
+src/**/*.class
+
+# =========================
+
+# Dependency libraries
+
+# =========================
+
+lib/*.jar
+
+# =========================
+
+# Batch / runtime files
+
+# =========================
+
+*.bat
+*.sh
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.swp
+*.bak
+*.tmp
